@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fanfik 3 – Vipeerek w VIPMC</title>
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      background-color: #0f0005;
+      color: #ff9999;
+      font-family: 'Georgia', serif;
+      line-height: 1.8;
+      overflow-y: auto;
+      overflow-x: hidden;
+    }
+    .container {
+      min-height: 100vh;
+      padding: 30px 50px;
+      box-sizing: border-box;
+    }
+    h1 {
+      text-align: center;
+      color: #ff5555;
+      text-shadow: 0 0 25px #ff0000;
+      font-size: 4.8rem;
+      margin: 30px 0;
+    }
+    .chapters {
+      text-align: center;
+      margin: 50px 0;
+    }
+    .btn {
+      display: inline-block;
+      background: #330000;
+      color: #ff9999;
+      border: 3px solid #ff5555;
+      padding: 20px 45px;
+      margin: 15px;
+      font-size: 1.8rem;
+      cursor: pointer;
+      border-radius: 15px;
+      transition: all .5s;
+      min-width: 300px;
+    }
+    .btn:hover, .btn.active {
+      background: #ff5555;
+      color: #000;
+      box-shadow: 0 0 40px #ff0000;
+    }
+    .content {
+      display: none;
+      margin: 30px 0;
+    }
+    .active {
+      display: block;
+    }
+    p {
+      line-height: 1.9;
+      margin-bottom: 35px;
+      font-size: 1.5rem;
+    }
+    .narrator {
+      font-style: italic;
+      color: #ffcccc;
+      margin: 30px 0;
+    }
+    .speaker {
+      font-weight: bold;
+      color: #ff3366;
+      font-size: 1.8rem;
+    }
+    .sound {
+      font-style: italic;
+      color: #ff6666;
+      font-size: 1.6rem;
+    }
+    .blood {
+      color: #ff3366;
+      font-weight: bold;
+      font-size: 3.2rem;
+      text-shadow: 0 0 20px #ff0000;
+      text-align: center;
+      margin: 60px 0;
+    }
+    .final {
+      text-align: center;
+      font-size: 6rem;
+      color: #00ffff;
+      text-shadow: 0 0 250px #00ffff;
+      margin: 100px 0;
+    }
+    .disclaimer {
+      font-size: 1.05em;
+      color: #cc3333;
+      text-align: center;
+      margin-top: 120px;
+      font-style: italic;
+      border-top: 1px solid #440000;
+      padding-top: 40px;
+    }
+    #warning {
+      position: fixed;
+      inset: 0;
+      background: #000;
+      color: #ff4444;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px;
+      z-index: 9999;
+    }
+    #warning h1 {
+      font-size: 4rem;
+      margin-bottom: 30px;
+      color: #ff0000;
+      text-shadow: 0 0 20px #ff0000;
+    }
+    #warning p {
+      font-size: 1.6rem;
+      margin: 15px 0;
+      max-width: 800px;
+    }
+    .buttons {
+      margin-top: 60px;
+    }
+    .btn-warning {
+      background: #220000;
+      color: #ff9999;
+      border: 3px solid #ff4444;
+      padding: 20px 60px;
+      font-size: 1.8rem;
+      margin: 20px;
+      cursor: pointer;
+      border-radius: 12px;
+      transition: all 0.4s;
+    }
+    .btn-warning:hover {
+      background: #ff4444;
+      color: #000;
+      box-shadow: 0 0 40px #ff0000;
+    }
+    #main-content {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+<div id="warning">
+  <h1>UWAGA / WARNING / WARNUNG</h1>
+  <p>Ta strona zawiera treści wyłącznie dla osób pełnoletnich (18+).<br>
+  <strong>OSTRZEŻENIE: Bardzo mocne sceny 18+, seks, wulgaryzmy, elementy fantazji.</strong></p>
+  
+  <p style="margin: 40px 0 20px; font-size: 1.8rem;">This page contains adult content (18+ only).<br>
+  <strong>WARNING: Very explicit 18+ scenes, sex, vulgar language, fantasy elements.</strong></p>
+  
+  <p style="margin: 40px 0 60px; font-size: 1.8rem;">Diese Seite enthält ausschließlich Inhalte für Volljährige (18+).<br>
+  <strong>WARNUNG: Sehr explizite 18+ Szenen, Sex, vulgäre Sprache, Fantasie-Elemente.</strong></p>
+
+  <p style="margin-top:40px; font-size:1.3rem; color:#ffaaaa;">
+    <strong>INFORMACJA PRAWNA:</strong> Niniejsza historia jest w pełni fikcyjna. Wszelkie podobieństwa nicków, w tym Lilyeczka do Lily lub innych osób, są przypadkowe i nieintencjonalne. Postacie występujące w tej fantazji nie mają żadnego związku z rzeczywistymi osobami. To czysta fantazja erotyczna stworzona wyłącznie w celach rozrywkowych.
+  </p>
+
+  <div class="buttons">
+    <button class="btn-warning" onclick="enterSite()">Mam 18+ lat – wchodzę / I'm 18+ – enter / Ich bin 18+ – eintreten</button>
+    <button class="btn-warning" onclick="leaveSite()">Nie mam 18 lat – wychodzę / I'm under 18 – leave / Ich bin unter 18 – verlassen</button>
+  </div>
+</div>
+
+<div id="main-content">
+
+<div class="container">
+  <h1>FANFIK 3 – VIPEREK W VIPMC</h1>
+
+  <p style="text-align: center; font-style: italic; font-size: 1.9rem;">
+    VIPEREK • LILYECZKA • MIESZKAŃCY VIPMC • 6 BARDZO DŁUGICH ROZDZIAŁÓW • MOCNY 18+
+  </p>
+
+  <div class="chapters">
+    <div class="btn active" onclick="show(1)">01 – Przyjazd do VIPMC</div>
+    <div class="btn" onclick="show(2)">02 – Pierwsze ofiary</div>
+    <div class="btn" onclick="show(3)">03 – Spotkanie z Lilyeczką</div>
+    <div class="btn" onclick="show(4)">04 – Lilyeczka siada</div>
+    <div class="btn" onclick="show(5)">05 – Ruchanie całego serwera</div>
+    <div class="btn" onclick="show(6)">06 – Finał wizyty</div>
+  </div>
+
+  <!-- ROZDZIAŁ 1 -->
+  <div id="ch1" class="content active">
+    <p class="blood">ROZDZIAŁ 1 – PRZYJAZD DO VIPMC</p>
+    <p class="narrator">Vipeerek dawno nie odwiedzał VIPMC. Serwer był pełen starych znajomych, memów, starych baz i ludzi, którzy znali go od samego początku. Postanowił zrobić im niespodziankę. Przyjechał późnym wieczorem, wszedł na spawn i od razu poczuł znajomą atmosferę – mieszankę napięcia i podniecenia. Wszyscy wiedzieli, po co przyjechał.</p>
+    <p class="speaker">Vipeerek:</span> „No to co, chłopaki… dawno mnie nie było. Ktoś chce się przywitać?”</p>
+    <p class="narrator">Chodził powoli po spawncie, witał się z każdym, klepał po plecach, uśmiechał się tym swoim charakterystycznym uśmiechem. Każdy, kto na niego patrzył, wiedział, że dzisiejsza noc będzie długa i mokra. Serwer zaczął się robić coraz bardziej gorący. Ludzie szeptali między sobą, niektórzy już się czerwienili.</p>
+    <p class="speaker">Vipeerek:</span> „Nie bójcie się… przyjechałem was wszystkich zerżnąć.”</p>
+    <p class="narrator">Vipeerek nie spieszył się. Chciał, żeby wszyscy poczuli napięcie. Przeszedł przez kilka domów, pogadał chwilę, a potem zaczął działać. Pierwszy chłopak, którego złapał, nie miał nawet czasu zareagować – Vipeerek przycisnął go do ściany i zaczął mocno całować, jednocześnie wsuwając rękę w spodnie.</p>
+    <p class="speaker">Vipeerek:</span> „Na kolana. Szybko.”</p>
+    <p class="narrator">Chłopak posłusznie uklęknął. Vipeerek wyciągnął kutasa i wbił mu się głęboko w gardło. Trzymał go za włosy i rżnął usta mocno, głęboko, bez litości. Jęki niosły się po spawncie.</p>
+  </div>
+
+  <!-- ROZDZIAŁ 2 -->
+  <div id="ch2" class="content">
+    <p class="blood">ROZDZIAŁ 2 – PIERWSZE OFIARY</p>
+    <p class="narrator">Pierwszy chłopak szybko znalazł się na kolanach. Vipeerek trzymał go za włosy i wbijał mu się głęboko w gardło. Chłopak dławił się, ale brał wszystko, co Vipeerek mu dawał. Po chwili Vipeerek obrócił go, przygiął do stołu i wszedł w niego od tyłu – mocno, głęboko, bez litości. Jęki niosły się po całym spawncie.</p>
+    <p class="speaker">Vipeerek:</span> „Kurwa, jaki ciasny… bierz całego.”</p>
+    <p class="narrator">Kolejny chłopak dołączył chwilę później. Vipeerek rżnął ich obu na zmianę – jednego w dupę, drugiego w gardło. Potem przyszli następni. Serwer zamienił się w jedno wielkie pole do ruchania. Vipeerek brał ich po kolei, czasem po dwóch, czasem po trzech. Każdy chciał poczuć Vipeerka w sobie.</p>
+    <p class="speaker">Vipeerek:</span> „Następny! Na kolana!”</p>
+    <p class="narrator">Godziny mijały. Vipeerek był niezmordowany. Rżnął, dochodził, znowu rżnął. Sperma lała się po podłodze, po ścianach, po twarzach. Każdy, kto wchodził na spawn, od razu był wciągany do akcji. Jęki i mokre odgłosy niosły się po całym serwerze.</p>
+  </div>
+
+  <!-- ROZDZIAŁ 3 -->
+  <div id="ch3" class="content">
+    <p class="blood">ROZDZIAŁ 3 – SPOTKANIE Z LILYECZKĄ</p>
+    <p class="narrator">W końcu Vipeerek wszedł do jednego z większych domów i zobaczył ją – Lilyeczkę. Była piękna, z długimi włosami, uśmiechem, który rozbrajał, ale przede wszystkim z ogromną, soczystą, idealnie kształtną dupą, która ledwo mieściła się w spodenkach. Lilyeczka uśmiechnęła się zalotnie, wiedząc, co się zaraz stanie.</p>
+    <p class="speaker">Lilyeczka:</span> „W końcu przyjechałeś… czekałam na ciebie.”</p>
+    <p class="narrator">Vipeerek nie powiedział ani słowa. Podszedł, złapał ją za biodra i przyciągnął do siebie. Lilyeczka odwróciła się tyłem, zsunęła spodenki i pokazała mu swoją wielką, miękką, ciężką dupę.</p>
+    <p class="speaker">Lilyeczka:</span> „Chodź… usiądę na tobie. Chcę poczuć, jak mnie rozrywasz.”</p>
+  </div>
+
+  <!-- ROZDZIAŁ 4 -->
+  <div id="ch4" class="content">
+    <p class="blood">ROZDZIAŁ 4 – LILYECZKA SIADA</p>
+    <p class="narrator">Lilyeczka odwróciła się plecami, rozsunęła nogi i powoli usiadła na twardym kutasie Vipeerka. Jej ogromna, ciężka dupa opadła na niego całym ciężarem. Vipeerek jęknął głośno – nigdy nie czuł czegoś tak ciasnego, gorącego i miękkiego jednocześnie.</p>
+    <p class="speaker">Vipeerek:</span> „Kurwa… jaka wielka… jak ty to robisz?”</p>
+    <p class="speaker">Lilyeczka:</span> „Lubisz? To dopiero początek.”</p>
+    <p class="narrator">Lilyeczka zaczęła jeździć – powoli na początku, potem coraz szybciej. Jej wielka dupa uderzała o niego głośno, klaskając przy każdym opadnięciu. Vipeerek trzymał ją za biodra, wbijał się głębiej, czując, jak jej miękka, gorąca dupa ściska go ze wszystkich stron.</p>
+    <p class="speaker">Lilyeczka:</span> „Mocniej… rozwal mnie… chcę czuć, jak dochodzisz głęboko.”</p>
+    <p class="narrator">Vipeerek nie wytrzymał długo. Z głośnym, długim jękiem eksplodował w niej – potężna, gruba fontanna spermy wypełniła ją do granic możliwości. Sperma wyciekała z niej strumieniami, spływała po jej udach, po nogach Vipeerka. Lilyeczka doszła jednocześnie, drżąc całym ciałem, głośno jęcząc.</p>
+    <p class="speaker">Lilyeczka:</span> „Kurwa… tyle tego… zalałeś mnie całego…”</p>
+    <p class="speaker">Vipeerek:</span> „Jeszcze nie skończyłem.”</p>
+  </div>
+
+  <!-- ROZDZIAŁ 5 -->
+  <div id="ch5" class="content">
+    <p class="blood">ROZDZIAŁ 5 – RUCHANIE CAŁEGO SERWERA</p>
+    <p class="narrator">Po Lilyeczce Vipeerek nie skończył. Przeszedł przez cały serwer i ruchał każdego, kto chciał. Na stole, na łóżkach, na trawie, w bazach – brał ich po kolei, czasem po dwóch naraz. Jęki i krzyki niosły się po całym VIPMC. Każdy chciał poczuć Vipeerka w sobie.</p>
+    <p class="speaker">Vipeerek:</span> „Następny! Na kolana!”</p>
+    <p class="narrator">Lilyeczka patrzyła na to wszystko z boku, uśmiechając się z zadowoleniem. Vipeerek był w swoim żywiole – rżnął, dochodził, znowu rżnął. Serwer nigdy nie był tak mokry i tak głośny.</p>
+    <p class="narrator">Godziny mijały. Vipeerek brał ich wszystkich – chłopaków, dziewczyny, wszystkich po kolei. Sperma lała się strumieniami. Każdy, kto wchodził na spawn, od razu był wciągany do akcji.</p>
+  </div>
+
+  <!-- ROZDZIAŁ 6 -->
+  <div id="ch6" class="content">
+    <p class="blood">ROZDZIAŁ 6 – FINAŁ WIZYTY</p>
+    <p class="narrator">Gdy Vipeerek w końcu skończył, cały serwer leżał zmęczony, zadowolony i zalany spermą. On sam siedział na środku, uśmiechnięty, z Lilyeczką na kolanach. Jej wielka dupa wciąż była mokra od jego spermy.</p>
+    <p class="speaker">Vipeerek:</span> „To była naprawdę dobra wizyta.”</p>
+    <p class="speaker">Lilyeczka:</span> „Wracaj szybko… moja dupa na ciebie czeka.”</p>
+    <p class="narrator">Vipeerek pocałował ją ostatni raz, wstał i wyszedł z serwera. Za nim został mokry, zadowolony VIPMC – gotowy na jego następną wizytę.</p>
+    <p class="final">
+      KONIEC
+    </p>
+  </div>
+
+  <p class="disclaimer">
+    Niniejsza historia jest w pełni fikcyjna. Wszelkie podobieństwa nicków, w tym Lilyeczka do Lily lub innych osób, są przypadkowe i nieintencjonalne. Postacie występujące w tej fantazji nie mają żadnego związku z rzeczywistymi osobami. To czysta fantazja erotyczna stworzona wyłącznie w celach rozrywkowych.
+  </p>
+</div>
+
+</div> <!-- koniec main-content -->
+
+<script>
+  function enterSite() {
+    document.getElementById('warning').style.display = 'none';
+    document.getElementById('main-content').style.display = 'block';
+  }
+
+  function leaveSite() {
+    window.location.href = 'https://www.google.pl';
+  }
+
+  function show(n) {
+    document.querySelectorAll('.content').forEach(c => c.classList.remove('active'));
+    document.getElementById('ch'+n).classList.add('active');
+    document.querySelectorAll('.btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.btn')[n-1].classList.add('active');
+  }
+</script>
+
+</body>
+  </html>
